@@ -1,1 +1,5 @@
-# UNP_PYTHON_PROGRAMMING_PROJECT_GOWTHAM
+I am Gowtham , and I have successfully completed a Python Programming Course with UNP Education. I learned Python from scratch and gained a strong foundation in coding, logical thinking, and problem-solving.
+During the course, I learned key Python concepts including variables, data types, assignments, operators, expressions, conditional statements (if, if-else, elif), loops (for, while, nested loops), and data structures such as strings, lists, tuples, dictionaries, and arrays. I also learned functions and practiced various programs that helped me apply these concepts and improve my problem-solving skills.
+I had the wonderful opportunity to present my programs and a project during the Demo Day, which was a great learning and presentation experience. I sincerely thank all my teachers and the UNP Education team for their constant support, guidance, and encouragement throughout the course.
+
+GOOGLE COLAB LINK FOR CODE:https://drive.google.com/file/d/1cNsVgd8P1pLJwHxGi7i9cwTELvf8cK_z/view?usp=sharing
